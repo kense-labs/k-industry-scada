@@ -1,6 +1,6 @@
 # k-industry-scada
 
-K1847 · 遥测标签目录 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1847 · 遥测标签目录 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 SCADA 遥测标签目录管理，按区域过滤有效测点标签并隔离坏质量标签，确保无效/缺测测点不计入有效标签汇总。
 
@@ -11,7 +11,7 @@ SCADA 遥测标签目录管理，按区域过滤有效测点标签并隔离坏�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import industry_scada;`：
 
 ```sh
-k add kense-labs/k-industry-scada --version "^0.1.0"
+k add kense-labs/k-industry-scada --version "^0.1.1"
 k lock
 k audit
 ```
