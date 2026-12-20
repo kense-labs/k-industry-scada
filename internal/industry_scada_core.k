@@ -1,4 +1,4 @@
-namespace core;
+namespace industry_scada_core;
 
 import std;
 

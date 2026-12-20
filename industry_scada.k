@@ -1,7 +1,7 @@
 namespace industry_scada;
 
 import std;
-import .internal.core;
+import .internal.industry_scada_core;
 
 struct TagCatalog {
     count:   i64     = 0,
@@ -27,7 +27,7 @@ fn scada_diagnostic(rc: i64) -> const u8[:] {
 
 fn register_tag(cat: TagCatalog&, tid: i64, area_id: i64, val: i64, qual: i64) -> bool {
     if tid <= 0 || area_id <= 0 || cat.count >= 16 { return false; }
-    if core::find_tag(cat.tag_id[..], cat.count, tid) >= 0 { return false; }
+    if industry_scada_core::find_tag(cat.tag_id[..], cat.count, tid) >= 0 { return false; }
     let i = cat.count;
     cat.tag_id[i] = tid; cat.area[i] = area_id; cat.value[i] = val; cat.quality[i] = qual;
     cat.count = i + 1;
